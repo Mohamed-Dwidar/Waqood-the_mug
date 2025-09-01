@@ -1,0 +1,24 @@
+ # Add any directories, files, or patterns you don't want to be tracked by version control
+
+### CodeIgniter ###
+*/config/development
+*/logs/log-*.php
+!*/logs/index.html
+*/cache/*
+!*/cache/index.html
+!*/cache/.htaccess
+
+#codeigniter 3
+application/config/database.php
+application/config/config.php
+upload
+
+/nbproject/
+.idea/*
+
+
+application/logs/*
+!application/logs/index.html
+!application/logs/.htaccess
+/nbproject/private/
+/application/controllers/Test.php
